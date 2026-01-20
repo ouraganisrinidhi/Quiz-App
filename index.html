@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <h1 class="main-title">QUIZ</h1>
+
+  <div class="quiz-container">
+
+    <div id="welcomeBox">
+      <h2>Welcome to Srii Quiz!</h2>
+      <button id="welcomeStartBtn">Start Quiz</button>
+    </div>
+
+    <div id="nameBox" class="hide">
+      <input type="text" id="userName" placeholder="Enter your name">
+      <button id="confirmNameBtn">Next</button>
+    </div>
+
+    <div id="confirmBox" class="hide">
+      <h2>Let's Start the Quiz!</h2>
+      <select id="categorySelect">
+        <option value="">-- Choose Subject --</option>
+        <option value="html">HTML</option>
+        <option value="js">JavaScript</option>
+      </select>
+      <button id="startQuizBtn">Start Quiz</button>
+    </div>
+
+    <div id="quizBox" class="hide">
+      <h2 id="question"></h2>
+      <div id="answers"></div>
+      <button id="nextBtn">Next</button>
+    </div>
+
+    <div id="resultBox" class="hide">
+      <h2>Result</h2>
+      <canvas id="resultChart" width="300" height="300"></canvas>
+      <p id="summary"></p>
+      <button onclick="location.reload()">Restart</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
